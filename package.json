@@ -15,10 +15,10 @@
     "node": ">=22.13"
   },
   "dependencies": {
-    "chart.js": "4.4.7"
+    "chart.js": "4.6.3"
   },
   "license": "MIT",
   "devDependencies": {
-    "puppeteer-core": "^23.11.1"
+    "puppeteer-core": "^26.3.0"
   }
 }

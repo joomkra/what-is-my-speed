@@ -15,6 +15,6 @@ services:
       # AUTH_USER: admin            # optional HTTP basic auth
       # AUTH_PASSWORD: change-me
       # DEFAULT_INTERVAL_MINUTES: 30  # interval of the profile created on first boot
-    # To bind tests to specific host interfaces (profile "interface" option),
-    # use host networking instead of the port mapping above:
+    # To test from a host address such as a VPN or a second connection (profile
+    # "source IP" option), use host networking instead of the port mapping above:
     # network_mode: host
